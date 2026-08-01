@@ -201,7 +201,7 @@ Quanto mais próxima da CPU:
 
 ---
 
-# Resumo para Prova
+# Resumo
 
 | Conceito   | Definição                                             |
 | ---------- | ----------------------------------------------------- |
